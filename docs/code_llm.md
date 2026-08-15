@@ -22,6 +22,9 @@
 
 ## Code LLM
 
+- **Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models**, `arXiv, 2607.12463`, [arxiv](https://arxiv.org/abs/2607.12463), [code](https://github.com/TIGER-AI-Lab/FIM-Midtraining), [models and dataset](https://huggingface.co/collections/TIGER-Lab/fim-midtraining)
+
+    *Yubo Wang, Jiarong Liang, Yuxuan Zhang, Xuye Liu, Cong Wei, Yuyu Zhang, Ping Nie, Wenhu Chen*
 - [KAT-Dev-32B  is an open-source 32B-parameter model for software engineering tasks.](https://huggingface.co/Kwaipilot/KAT-Dev)  🤗 
 - **Critique-Coder: Enhancing Coder Models by Critique Reinforcement 
   Learning**, `arXiv, 2509.22824`, [arxiv](http://arxiv.org/abs/2509.22824v1), [pdf](http://arxiv.org/pdf/2509.22824v1.pdf), cication: [**-1**](None) 
